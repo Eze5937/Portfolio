@@ -118,3 +118,52 @@
     .hero .image-section { max-width: 70%; width: 235px; justify-self: center; margin-top: 12px; }
     .hero .glow { width: 100%; height: auto; aspect-ratio: 1; }
 }
+
+/* A real project preview, framed without changing the source screenshot. */
+.showcase .project-shot {
+    display: block;
+    background: var(--shot-bg, #21192d);
+    padding: 10px 10px 12px;
+    text-decoration: none;
+    color: #f7edff;
+    border-bottom: 1px solid #392d4d;
+}
+.project-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 8/5;
+    border: 1px solid #ffffff35;
+    border-radius: 0 0 7px 7px;
+    object-fit: cover;
+    object-position: top center;
+}
+.project-shot:focus-visible { outline-offset: -4px; }
+.shot-toolbar {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 28px 1fr auto;
+    gap: 8px;
+    padding: 7px 8px;
+    background: #17131f;
+    border: 1px solid #ffffff30;
+    border-bottom: 0;
+    border-radius: 8px 8px 0 0;
+    color: #eee7f6;
+    font-size: clamp(.62rem, 1.25vw, .74rem);
+    line-height: 1.35;
+}
+.shot-indicators { display: flex; gap: 3px; }
+.shot-indicators i { display: block; width: 5px; height: 5px; background: #9f94ad; border-radius: 50%; }
+.shot-action { color: #efe3ff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.project-shot:hover .shot-action, .project-shot:focus-visible .shot-action { color: #fff; }
+.shot-schoolhouse { --shot-bg: #1d3d32; }
+.shot-deenal { --shot-bg: #59372a; }
+.shot-factory { --shot-bg: #163a45; }
+.shot-ruma { --shot-bg: #4b3b1b; }
+@media (max-width: 390px) {
+    .showcase .project-shot { padding: 7px 7px 8px; }
+    .shot-toolbar { grid-template-columns: 17px 1fr auto; gap: 4px; padding-inline: 5px; }
+    .shot-indicators { gap: 2px; }
+    .shot-indicators i { width: 4px; height: 4px; }
+}
